@@ -1,0 +1,72 @@
+/* ==========================
+   GLOBAL RESET
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html,
+body,
+#root{
+    width:100%;
+    min-height:100vh;
+    overflow-x:hidden;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family: "Poppins", sans-serif;
+    background:#050816;
+    color:#fff;
+}
+
+/* ==========================
+   APP
+========================== */
+
+.App{
+    width:100%;
+    min-height:100vh;
+    margin:0;
+    padding:0;
+    overflow-x:hidden;
+}
+
+/* Every section occupies full width */
+
+section{
+    width:100%;
+    position:relative;
+}
+
+/* Images */
+
+img{
+    max-width:100%;
+    display:block;
+}
+
+/* Links */
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+/* Buttons */
+
+button{
+    border:none;
+    outline:none;
+    cursor:pointer;
+    font-family:inherit;
+}
+
+/* Lists */
+
+ul{
+    list-style:none;
+}
